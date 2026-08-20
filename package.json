@@ -1,0 +1,18 @@
+{
+  "name": "cherish-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "만들고 있는 사이트들을 카드 한 장씩으로 세워두는 개인 프로젝트 허브",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -l 5173",
+    "intro": "node tools/convertToPath.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "opentype.js": "^2.0.0"
+  }
+}
